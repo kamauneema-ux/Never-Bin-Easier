@@ -1,30 +1,95 @@
-# Never Bin Easier — interactive waste station
+Never Bin Easier
 
-A static browser application for the individual evaluation and redesign of the original shared-opening waste sorting station. The digital interface is the primary redesigned interaction; the physical model complements it.
+Project Overview
 
-## Run locally
-Open `index.html` in a browser. Keep `styles.css`, `app.js`, and `iteration-1.html` in the same folder. No installation, API keys, internet connection or build process is needed.
+Never Bin Easier is an interactive waste sorting prototype developed as part of my MSc in Interaction and Experience Design at the University of Limerick.
 
-## Publish using GitHub Pages
-1. Extract the ZIP. Create a GitHub repository (for example `Never-Bin-Easier-Prototype`).
-2. Upload the files **inside** the extracted project folder to the repository root, not the enclosing ZIP or directory. The root must contain `index.html`.
-3. In repository Settings → Pages, select Deploy from a branch, choose `main` and `/ (root)`, then Save. A public repository is usually simplest for a student demonstration.
-4. Open the published site after deployment. Copy the actual URL displayed by GitHub Pages into the report introduction and Section 9.2. Test the link in a private browser window. No deployment has been performed by this package.
+The original group project aimed to simplify waste disposal by removing the need for users to choose the correct bin. My individual redesign focuses on improving system feedback, disposal confirmation and error recovery based on participant feedback.
 
-## Iterations
-- Iteration 1 (`iteration-1.html`): the existing feedback-state prototype, retained without rewriting its history.
-- Iteration 2 (`index.html`): explicit item selection and placement; guided recovery; sequential disposal for mixed items; busy and unavailable handling; session trace; display-only mode; responsive interface; optional sound; manual or automatic processing.
+Live Prototype
 
-## Demonstration
-Use Experience. Choose an example, place it in the opening, and follow the simulated actions. For screenshots, open demonstration settings and turn automatic processing off. Finish processing manually; completion remains visible until you finish the item. Display only hides the demonstration controls; Escape or Return to demonstration restores them. The public display itself is non-touch.
+https://kamauneema-ux.github.io/Never-Bin-Easier/
 
-Recommended journeys: dry paper; partly filled cup (empty then retry); mixed items (separate then dispose each); oversized box; unrecognised item (one retry then reject); second item while processing; unavailable station (alternative disposal then restore). Session history records simulated events and can export JSON. Reloading clears history.
+Evaluation
 
-## Design rationale and boundaries
-The implementation is based on the evaluation themes of discoverability, status visibility, completion, transparency, error recovery, and hygiene. Rejection sound reflects participant P05's suggestion. Example items have predefined outcomes; the app does not give real recycling advice or perform recognition, sorting, or environmental measurement. Retrieval, safe mechanical operation, screen cleaning and installation require physical development. Display protection is conceptual; timings are illustrative. No new participant testing is claimed. Do not present this as a production waste management system.
+Five participants took part in the evaluation of the original prototype. The findings highlighted several areas for improvement:
 
-## Academic documentation
-The supplied implementation was developed with ChatGPT assistance from the student's evaluation-informed requirements. Review, adapt and test the source yourself; acknowledge the assistance accurately in the report according to the lecturer's academic requirements. Do not describe the supplied code as independently authored. The visible station interface does not include authorship wording because it represents the user-facing product experience.
+Understanding how to use the station.
 
-## Suggested report evidence
-Capture Iteration 1, Iteration 2's complete layout, and complete journeys from Ready through outcome and return to Ready (or alternative disposal). Capture the physical model separately. Use the trace to document demonstration actions, not participant measurements. Add the actual published link once deployed.
+Knowing what happens after inserting an item.
+
+Recognising when disposal is complete.
+
+Knowing what to do when something goes wrong.
+
+Reducing unnecessary physical contact.
+
+These findings informed the individual redesign.
+
+Prototype Development
+
+Iteration 1
+
+The first digital prototype explored different feedback messages, system states and recovery instructions.
+
+Iteration 2
+
+The second iteration extends the original feedback interface to demonstrate complete disposal interactions from beginning to end.
+
+A physical feedback model was also developed to explore how the digital display could be integrated into the original waste sorting station.
+
+Key Features
+
+Clear instructions for waste disposal.
+
+Feedback during processing.
+
+Confirmation of waste destination.
+
+Guidance for oversized and mixed items.
+
+Recovery instructions for unsuccessful disposal.
+
+Sound alerts for rejected items.
+
+Non-touch public display.
+
+Session history for documenting simulated interactions.
+
+How to Use the Prototype
+
+Select an example waste item.
+
+Place the item in the simulated opening.
+
+Observe the feedback displayed by the station.
+
+Follow any instructions provided.
+
+Complete the interaction.
+
+Technologies Used
+
+HTML
+
+CSS
+
+JavaScript
+
+GitHub Pages
+
+Limitations
+
+The prototype simulates automatic waste sorting using predefined outcomes. It does not recognise or sort actual waste. Further development and evaluation are needed to assess its performance in a real public environment.
+
+Academic Context
+
+University of Limerick
+
+MSc Interaction and Experience Design
+
+CS6431 / CS6441 – Foundations of Interaction and Experience Design
+
+Assignment 4: Evaluation and Redesign
+
+Academic Year 2026/2027
