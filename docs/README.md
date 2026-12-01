@@ -52,7 +52,7 @@ Recovery instructions for unsuccessful disposal.
 
 Sound alerts for rejected items.
 
-Non-touch public display.
+Non touch public display.
 
 Session history for documenting simulated interactions.
 
