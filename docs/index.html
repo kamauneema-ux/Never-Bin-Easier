@@ -33,8 +33,8 @@
   <div class="hero">
     <div class="hero-copy">
       <p class="eyebrow">Individual redesign · Iteration 2</p>
-      <h1>One opening. <span class="grad">Clear feedback.</span></h1>
-      <p class="lede">Explore a complete disposal journey, from placing an item to understanding the outcome, without ever having to choose a bin.</p>
+      <h1>Never Bin <span class="grad">Easier.</span></h1>
+      <p class="lede">An interactive waste sorting prototype.</p>
     </div>
     <ul class="themes" aria-label="Design themes from the evaluation">
       <li>Discoverability</li><li>System status</li><li>Completion</li><li>Transparency</li><li>Error recovery</li><li>Hygiene</li>
@@ -88,7 +88,7 @@
         </div>
       </div>
 
-      <p class="station-caption">Conceptual station display under a protective hood. The screen is non-touch and does not require user input. Compartment indicators mirror the confirmed destination.</p>
+      <p class="station-caption">The station provides feedback without requiring users to touch the screen.</p>
       <div id="exitWrap" class="exit-wrap" hidden>
         <button id="exitDisplay" class="secondary" type="button">Return to the demonstration</button>
         <p class="micro">Or press Esc.</p>
@@ -97,7 +97,7 @@
 
     <section class="card controls" aria-labelledby="controlsTitle">
       <div class="card-head">
-        <div><p class="eyebrow">Simulation controls</p><h2 id="controlsTitle">Try a disposal journey</h2></div>
+        <div><p class="eyebrow">Simulation controls</p><h2 id="controlsTitle">Test the station</h2></div>
         <button class="quiet" id="reset" type="button"><span aria-hidden="true">↺</span> Reset</button>
       </div>
       <p class="muted">Choose an example item. These controls represent physical actions and station events, not controls on the public display.</p>
@@ -110,7 +110,7 @@
             <button id="unavailable" class="secondary" type="button">Simulate station unavailable</button>
             <button id="restore" class="secondary" type="button" hidden>Restore station service</button>
           </div>
-          <label class="switch"><input id="sound" type="checkbox" role="switch"><span class="track" aria-hidden="true"></span><span>Supplementary rejection sound</span></label>
+          <label class="switch"><input id="sound" type="checkbox" role="switch"><span class="track" aria-hidden="true"></span><span>Rejection sound</span></label>
           <label class="switch"><input id="auto" type="checkbox" role="switch" checked><span class="track" aria-hidden="true"></span><span>Automatically advance processing</span></label>
           <p class="micro">Processing delays are illustrative, not measured. Turn automatic processing off to capture screenshots or to explain each state.</p>
         </div>
@@ -121,7 +121,7 @@
 
   <section class="card trail-card" aria-labelledby="trailTitle">
     <div class="card-head">
-      <div><p class="eyebrow">Current journey</p><h2 id="trailTitle">From action to outcome</h2></div>
+      <div><p class="eyebrow">Current journey</p><h2 id="trailTitle">Interaction progress</h2></div>
       <button class="quiet" type="button" data-tab="history">View session history <span aria-hidden="true">→</span></button>
     </div>
     <ol id="trail" class="trail"></ol>
@@ -209,14 +209,14 @@
       <div class="compare-row" role="row"><span role="rowheader">Demonstration</span><span role="cell">Scenario controls</span><span role="cell">Sample selection and simulated physical actions</span></div>
       <div class="compare-row" role="row"><span role="rowheader">Documentation</span><span role="cell">Feedback simulation</span><span role="cell">Interaction history with timings and export</span></div>
     </div>
-    <a class="text-link" href="iteration-1.html">Explore the earlier feedback-screen iteration <span aria-hidden="true">→</span></a>
+    <a class="text-link" href="iteration-1.html">View Iteration 1 <span aria-hidden="true">→</span></a>
   </section>
 
   <article class="card info scope">
     <p class="eyebrow">Scope and limitations</p>
     <h2>About this prototype</h2>
-    <p>The application is an interactive simulation of an evaluation-informed redesign of the original physical waste station. Example items have predefined outcomes; no sensors, actual classification or real disposal decisions are implemented. The user-facing screen is non-touch, and the demonstration controls simulate actions that would occur at a physical station.</p>
-    <p>Screen housing, cleanability, item retrieval and sorting reliability remain physical design considerations. This prototype does not establish improved recycling rates or validated accessibility.</p>
+    <p>This prototype was developed based on feedback from the evaluation of the original waste sorting station. It demonstrates how the station could guide users during disposal without requiring them to touch the screen. The sorting outcomes are simulated.</p>
+    <p>Further development is needed to address screen protection, hygiene, safe item retrieval and sorting accuracy. The redesigned interface also requires further user evaluation.</p>
   </article>
   <button class="primary cta" type="button" data-tab="experience">Try the experience <span aria-hidden="true">→</span></button>
 </section>
@@ -225,12 +225,12 @@
 <section id="history" class="view" role="tabpanel" aria-labelledby="tab-history" hidden>
   <div class="hero">
     <div class="hero-copy">
-      <p class="eyebrow">Demonstration evidence</p>
+      <p class="eyebrow">Interaction records</p>
       <h1>Session <span class="grad">history</span></h1>
       <p class="lede">Review the simulated interactions performed in this browser session, including how long each step took.</p>
     </div>
     <div class="hero-actions">
-      <button id="downloadHistory" class="primary" type="button">Export interaction trace</button>
+      <button id="downloadHistory" class="primary" type="button">Export session history</button>
       <button id="clearHistory" class="secondary" type="button">Clear history</button>
     </div>
   </div>

@@ -358,7 +358,7 @@ function renderActions() {
     const icon = el('span', 'glyph', all[id].icon);
     icon.setAttribute('aria-hidden', 'true');
     const txt = el('div');
-    txt.append(el('strong', '', all[id].name), el('small', '', 'Example item · predefined scenario'));
+    txt.append(el('strong', '', all[id].name), el('small', '', 'Sample waste item'));
     box.append(icon, txt);
     area.append(box);
   };
@@ -417,7 +417,7 @@ function renderActions() {
     chosen(current);
     button('Separate the items', separate);
   } else if (state === 'unknown') {
-    heading('Try once more', 'The sample is deliberately unrecognised, including on the retry.');
+    heading('Try once more', 'Try inserting the item again. This sample will remain unrecognised.');
     chosen(current);
     button('Retrieve and retry the same item', retry);
   } else if (['large', 'reject'].includes(state)) {
@@ -461,7 +461,7 @@ function renderHistory() {
   const list = $('historyList');
   list.replaceChildren();
   if (!count) {
-    list.append(el('p', 'empty-state', 'No journeys recorded yet. Try an example in the Experience tab.'));
+    list.append(el('p', 'empty-state', 'No completed interactions yet.'));
     return;
   }
   [...history].reverse().forEach((item, index) => {
