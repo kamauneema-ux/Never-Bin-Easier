@@ -123,34 +123,62 @@ function closeJourney(outcome) {
   renderHistory();
 }
 
+
 /* Sound */
-function unlock() {
+async function unlock() {
   if (!$('sound').checked) return;
+
   try {
     audio = audio || new (window.AudioContext || window.webkitAudioContext)();
-    audio.resume().catch(() => {});
-  } catch (e) { /* audio unsupported; visual feedback remains */ }
+
+    if (audio.state !== 'running') {
+      await audio.resume();
+    }
+  } catch (e) {
+    console.warn('Audio unavailable:', e);
+  }
 }
 
-function beep() {
-  if (!$('sound').checked || !audio || audio.state !== 'running') return;
+async function beep() {
+  if (!$('sound').checked) return;
+
   try {
-    const t = audio.currentTime;
-    for (const [i, f] of [620, 440].entries()) {
-      const o = audio.createOscillator(), g = audio.createGain();
-      const start = t + i * 0.18;
+    await unlock();
+
+    if (!audio || audio.state !== 'running') return;
+
+    const t = audio.currentTime + 0.05;
+
+    for (const [i, f] of [880, 660].entries()) {
+      const o = audio.createOscillator();
+      const g = audio.createGain();
+      const start = t + i * 0.3;
+
+      o.type = 'sine';
       o.frequency.value = f;
+
       g.gain.setValueAtTime(0.0001, start);
-      g.gain.exponentialRampToValueAtTime(0.07, start + 0.02);
-      g.gain.exponentialRampToValueAtTime(0.0001, start + 0.13);
-      o.connect(g); g.connect(audio.destination);
-      o.start(start); o.stop(start + 0.14);
+      g.gain.exponentialRampToValueAtTime(0.35, start + 0.03);
+      g.gain.exponentialRampToValueAtTime(0.0001, start + 0.24);
+
+      o.connect(g);
+      g.connect(audio.destination);
+
+      o.start(start);
+      o.stop(start + 0.25);
     }
+
     $('soundChip').hidden = false;
     clearTimeout(chipTimer);
-    chipTimer = setTimeout(() => { $('soundChip').hidden = true; }, 1400);
-  } catch (e) { /* visual feedback remains */ }
+    chipTimer = setTimeout(() => {
+      $('soundChip').hidden = true;
+    }, 1400);
+
+  } catch (e) {
+    console.warn('Sound playback failed:', e);
+  }
 }
+
 
 /* Station display */
 function show(key, record = true) {
