@@ -1,0 +1,4 @@
+# Keep the private report (participant data, consent form, student details) out of the public site
+*.docx
+~$*
+
